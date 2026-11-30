@@ -15,6 +15,8 @@ SpecLance is a **storage format**, not an analysis framework. It ingests mzML
 and vendor raw files into a Lance store that is faster to read, cheaper to
 seek, and can hold many runs in a single directory.
 
+If SpecLance is useful to you, starring the repo helps other people find it.
+
 SpecLance is not a drop-in replacement for mzML: export is lossy (see
 [Known issues](#known-issues)). Keep your source files.
 
