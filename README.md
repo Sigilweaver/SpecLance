@@ -15,14 +15,16 @@ SpecLance is a **storage format**, not an analysis framework. It ingests mzML
 and vendor raw files into a Lance store that is faster to read, cheaper to
 seek, and can hold many runs in a single directory.
 
-If SpecLance is useful to you, starring the repo helps other people find it.
+SpecLance is an experiment. For new work, use [mzPeak](https://www.psidev.info/mzpeak), the HUPO Proteomics Standards
+Initiative's Parquet-based format for mass spectrometry data. It is the community standard, still in development, and
+has reference implementations in Rust, Python, R, TypeScript and C#.
 
 SpecLance is not a drop-in replacement for mzML: export is lossy (see
 [Known issues](#known-issues)). Keep your source files.
 
 ## Status
 
-Alpha. APIs and the on-disk schema may break without notice until 1.0.
+Experimental alpha. APIs and the on-disk schema may break without notice, and no 1.0 is scheduled.
 
 Implemented:
 
