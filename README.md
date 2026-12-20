@@ -24,7 +24,7 @@ SpecLance is not a drop-in replacement for mzML: export is lossy (see
 
 ## Status
 
-Experimental alpha. APIs and the on-disk schema may break without notice, and there is no plan for a 1.0.
+Experimental alpha. APIs and the on-disk schema may break without notice, and no 1.0 is scheduled.
 
 Implemented:
 
