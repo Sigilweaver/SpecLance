@@ -22,8 +22,8 @@ categories = ["science", "database", "encoding"]
 [workspace.dependencies]
 # Storage / Arrow
 lancedb = "=0.42.1"
-arrow-array = "=59.3.3"
-arrow-schema = "=59.3.3"
+arrow-array = "=60.2.0"
+arrow-schema = "=60.2.0"
 
 # Async + utilities
 futures = "0.3"
